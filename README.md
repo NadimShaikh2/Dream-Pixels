@@ -305,9 +305,9 @@ Response:
 
 # 👨‍💻 Author
 
-**Aadil Tamboli**  
+**Nadim Shaikh**  
 MERN Stack Developer  
-GitHub: https://github.com/AadilTamboli01
+GitHub: https://github.com/NadimShaikh2
 
 ---
 

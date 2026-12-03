@@ -66,7 +66,7 @@ DreamPixels/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/AadilTamboli01/DreamPixels.git
+git clone https://github.com/NadimShaikh2/Dream-Pixels.git
 cd DreamPixels
 ```
 
@@ -162,8 +162,8 @@ Request Body:
 
 ```json
 {
-  "name": "Aadil",
-  "email": "aadil@example.com",
+  "name": "Nadim",
+  "email": "nadim@example.com",
   "password": "123456"
 }
 ```
@@ -187,7 +187,7 @@ Request Body:
 
 ```json
 {
-  "email": "aadil@example.com",
+  "email": "nadim@example.com",
   "password": "123456"
 }
 ```
